@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# THE WORLD DISPATCH — entry program for make.fun news-image-20261204 (written into the repo 2026-12-05).
 """Render 'THE WORLD DISPATCH' — one-image summary of 4 December 2026 (1204 edition, v4).
 
 v4 recalibrated against the ACTUAL final winners of the only two finished

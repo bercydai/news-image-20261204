@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [news-image-20261204](https://make.fun/bounty/news-image-20261204):
 a single 1024×1024 image summarising the world news of **Friday 4 December 2026** —
-36 stories, 13 illustrated, every story dated and sourced.
+43 stories, 13 illustrated, every story dated and sourced.
 
 ## Run it
 
